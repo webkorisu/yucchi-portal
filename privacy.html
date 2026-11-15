@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- © 2026 YUCCHI. 無断複製・再配布禁止 -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light only">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>プライバシーポリシー | 編み物アプリ・くらしのアプリ ✿ YUCCHI ✿</title>
+<link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+<meta name="description" content="編み物アプリ・くらしのアプリのプライバシーポリシーです。アプリの記録はこの端末の中だけに保存され、外には送られません。お問い合わせの情報や外部サービスの扱いもご案内します。">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://webkorisu.github.io/yucchis-portal/privacy.html">
+
+<!-- OGP -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="✿ YUCCHI ✿">
+<meta property="og:title" content="プライバシーポリシー | 編み物アプリ・くらしのアプリ ✿ YUCCHI ✿">
+<meta property="og:description" content="アプリの記録はこの端末の中だけに保存され、外には送られません。情報の扱いについてご案内します。">
+<meta property="og:url" content="https://webkorisu.github.io/yucchis-portal/privacy.html">
+<meta property="og:image" content="https://webkorisu.github.io/yucchis-portal/assets/hero.jpg">
+<meta property="og:locale" content="ja_JP">
+
+<!-- Xカード -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="プライバシーポリシー | 編み物アプリ・くらしのアプリ ✿ YUCCHI ✿">
+<meta name="twitter:description" content="アプリの記録はこの端末の中だけに保存され、外には送られません。">
+<meta name="twitter:image" content="https://webkorisu.github.io/yucchis-portal/assets/hero.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{ color-scheme: light only; }
+  @media (prefers-color-scheme: dark) {
+    html { background: #FAFAF8 !important; }
+    body { background-color: #FAFAF8 !important; color: #5C5258 !important; }
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  :root{
+    --bg:#FAFAF8; --surface:#FFFFFF; --text:#5C5258; --text-sub:#9A908E;
+    --border:#E8E2DE; --nav-accent:#8B7E6E; --brand:#9C8748;
+    --radius:16px; --radius-sm:10px;
+  }
+  html,body{background:var(--bg);}
+  body{
+    font-family:'Zen Maru Gothic',sans-serif;color:var(--text);
+    min-height:100vh;line-height:1.8;
+    -webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%;
+  }
+  .site{max-width:680px;margin:0 auto;padding:0 20px 50px;}
+
+  /* ヘッダー */
+  header{text-align:center;padding:18px 0 12px;}
+  @media (min-width:680px){ header{padding:36px 0 12px;} }
+  header h1{
+    font-size:clamp(19px,4.6vw,24px);font-weight:500;
+    letter-spacing:.10em;line-height:1.4;margin-bottom:5px;
+  }
+  header h2{
+    font-family:'Cormorant Garamond',serif;
+    font-size:clamp(26px,6vw,36px);font-weight:400;
+    letter-spacing:.14em;line-height:1.2;margin-bottom:12px;
+  }
+  header .title-ja-sub{
+    font-size:14px;font-weight:500;color:var(--text-sub);
+    letter-spacing:.06em;opacity:.85;margin-bottom:14px;
+    display:flex;align-items:center;justify-content:center;gap:12px;
+  }
+  header .title-ja-sub::before,header .title-ja-sub::after{
+    content:'';display:block;width:28px;height:1px;
+    background:currentColor;opacity:.45;flex-shrink:0;
+  }
+  @media (max-width:640px){
+    header .title-ja-sub::before,header .title-ja-sub::after{display:none;}
+  }
+  header .brand{
+    font-family:'Cormorant Garamond',serif;font-size:14px;font-weight:400;
+    color:var(--brand);padding-top:0;display:inline-block;line-height:1.4;
+    text-decoration:none;transition:opacity .15s;
+    -webkit-tap-highlight-color:transparent;
+  }
+  header .brand .brand-deco{font-size:.75em;display:inline-block;vertical-align:.05em;}
+  @media (hover:hover){ header .brand:hover{opacity:.65;} }
+
+  /* 本文カード */
+  .card{
+    background:var(--surface);border:1.5px solid var(--border);
+    border-radius:var(--radius);padding:4px 22px 24px;margin-top:20px;
+  }
+  .card h2{
+    font-size:15px;font-weight:700;letter-spacing:.08em;
+    margin:26px 0 10px;padding-bottom:8px;border-bottom:1.5px solid var(--border);
+  }
+  .card h2::before{content:'✿';font-size:11px;color:var(--brand);margin-right:8px;}
+  .card p{font-size:14px;margin:0 0 10px;}
+  .card ul{font-size:14px;padding-left:1.3em;margin:0 0 10px;}
+  .card li{margin-bottom:6px;}
+  .card a{color:var(--nav-accent);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;}
+  .small{font-size:12px !important;color:var(--text-sub);}
+
+  /* ページ間リンク */
+  .page-links{display:flex;flex-wrap:wrap;justify-content:center;gap:0 6px;margin-top:26px;}
+  .page-links a,.page-links span{
+    font-size:12px;letter-spacing:.04em;padding:12px 10px;
+    color:var(--text-sub);text-decoration:none;
+  }
+  .page-links [aria-current]{color:var(--nav-accent);font-weight:700;}
+  @media (hover:hover){ .page-links a:hover{color:var(--nav-accent);} }
+  .back{text-align:center;}
+  .back a{
+    display:inline-block;font-size:13px;font-weight:700;letter-spacing:.04em;
+    color:var(--nav-accent);text-decoration:none;padding:12px 16px;
+  }
+
+  /* フッター */
+  .footer-row{display:flex;align-items:center;justify-content:space-between;margin-top:14px;padding:8px 2px 0;}
+  .footer-icons{display:flex;align-items:center;gap:8px;}
+  .icon-btn{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:30px;height:30px;border-radius:6px;
+    border:1.5px solid var(--border);background:var(--surface);text-decoration:none;
+  }
+  .icon-btn svg{fill:var(--text-sub);}
+  .last-updated{font-size:11px;color:var(--text-sub);opacity:.7;letter-spacing:.03em;}
+  .copy{text-align:center;font-size:11px;color:var(--text-sub);opacity:.8;letter-spacing:.03em;margin-top:26px;}
+
+  /* TOPへ戻る */
+  .top-btn{
+    position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+    background:var(--nav-accent);color:#fff;display:flex;align-items:center;justify-content:center;
+    text-decoration:none;font-size:11px;font-weight:700;letter-spacing:.03em;
+    box-shadow:0 6px 16px rgba(92,82,88,.24);
+    opacity:0;visibility:hidden;transform:translateY(8px);
+    transition:opacity .25s ease,transform .25s ease,visibility .25s;
+    z-index:50;-webkit-tap-highlight-color:transparent;
+  }
+  .top-btn.show{opacity:1;visibility:visible;transform:translateY(0);}
+  .top-btn:hover{filter:brightness(.92);}
+  .top-btn:active{transform:scale(.94);}
+  @media (prefers-reduced-motion:reduce){ .top-btn{transition:none;} }
+</style>
+</head>
+<body id="top">
+<div class="site">
+
+  <header>
+    <h1>プライバシーポリシー</h1>
+    <h2>Privacy Policy</h2>
+    <p class="title-ja-sub">大切な情報の扱いについて</p>
+    <a class="brand" href="index.html" aria-label="✿ YUCCHIのアプリ一覧を開く"><span class="brand-deco">✿</span>&nbsp;&nbsp;Y&nbsp;U&nbsp;C&nbsp;C&nbsp;H&nbsp;I&nbsp;&nbsp;<span class="brand-deco">✿</span></a>
+  </header>
+
+  <main class="card">
+
+    <h2>はじめに</h2>
+    <p>このサイトと、公開しているアプリ（以下「このサイトなど」）は、作者（YUCCHI）が個人で運営しています。お使いくださる方の情報を大切に扱います。</p>
+
+    <h2>集めている情報</h2>
+    <p>このサイトなどには、お名前・住所・電話番号などを入力していただく場所はありません。会員登録やログインもありません。</p>
+
+    <h2>アプリの記録について</h2>
+    <p>アプリに入れた内容や記録（目数のカウント、設定など）は、お使いの端末のブラウザの中にだけ保存されます。作者や外部のサーバーには送られません。</p>
+    <ul>
+      <li>端末が違うと、記録は共有されません。</li>
+      <li>ブラウザの「履歴を消去」や「キャッシュ削除」をすると、記録が消える場合があります。</li>
+    </ul>
+
+    <h2>アクセス解析について</h2>
+    <p>このサイトには、アクセスを調べるツールや、お使いの端末を追いかけるしくみは入れていません。</p>
+
+    <h2>お問い合わせでいただいた情報</h2>
+    <p>メールやXでいただいたメールアドレス・アカウント名・内容は、お返事や対応のためだけに使います。ご本人の同意なく第三者に渡すことはありません（法令にもとづく場合をのぞきます）。</p>
+
+    <h2>外部のサービスについて</h2>
+    <p>このサイトでは、次の外部サービスを使っています。アプリに入れた内容が、これらに送られることはありません。</p>
+    <ul>
+      <li><strong>文字のデザイン（Google Fonts）</strong><br>ページを開いたとき、文字を表示するためにGoogleのサーバーと通信します。このとき、IPアドレスなどがGoogleに送られる場合があります。<br><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Googleのプライバシーポリシー</a></li>
+      <li><strong>サイトの公開（GitHub Pages）</strong><br>このサイトはGitHub Pagesで公開しています。アクセスの記録がGitHubに残る場合があります。<br><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHubのプライバシーに関する声明</a></li>
+      <li><strong>X（旧Twitter）へのリンク</strong><br>リンク先での情報の扱いは、Xのルールによります。</li>
+    </ul>
+
+    <!--
+      ================================================================
+      【広告を始めるとき】（今は広告なし。始めるまでこのままでOK）
+      1) この位置に「広告について」の項目を足す（<h2>広告について</h2> ＋ <p>…</p>）
+         ※ 項目に番号は付けていないので、足しても数字の振り直しは不要
+         ※ 広告を入れるのはポータルとよみものだけ。アプリには入れない方針
+      2) 上の「アクセス解析について」の文章を、実際に合わせて書きかえる
+         （広告サービスを入れると、今の「追いかけるしくみは入れていません」は事実と合わなくなる）
+      3) 「外部のサービスについて」の一覧に、広告サービスを足す
+      4) 一番下の最終更新日を、足した日に変える
+      ================================================================
+    -->
+
+    <h2>このポリシーの変更</h2>
+    <p>必要に応じて、この内容を見直すことがあります。変更したときは、このページに載せます。</p>
+
+  </main>
+
+  <nav class="page-links" aria-label="サイトの情報">
+    <a href="operator.html">運営者情報</a>
+    <a href="contact.html">お問い合わせ</a>
+    <span aria-current="page">プライバシーポリシー</span>
+  </nav>
+  <p class="back"><a href="index.html">← アプリ一覧にもどる</a></p>
+
+  <div class="footer-row">
+    <div class="footer-icons">
+      <a href="index.html" aria-label="✿ YUCCHIのアプリ一覧を開く" class="icon-btn">
+        <svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12.74 1.67 L22 10 L22 20.5 Q22 22 20.5 22 L14.5 22 L14.5 15 L9.5 15 L9.5 22 L3.5 22 Q2 22 2 20.5 L2 10 L11.26 1.67 Q12 1 12.74 1.67 Z"/>
+        </svg>
+      </a>
+      <a href="https://x.com/yuttyan4444" target="_blank" rel="noopener noreferrer" aria-label="XでYUCCHIをフォロー" class="icon-btn">
+        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.747l7.73-8.835L1.254 2.25H8.08l4.254 5.622L18.244 2.25Zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77Z"/>
+        </svg>
+      </a>
+    </div>
+    <span class="last-updated">最終更新：2026.11.16</span>
+  </div>
+  <p class="copy">© 2026 YUCCHI'S — small tools for cozy days</p>
+
+</div>
+
+<a href="#top" class="top-btn" id="topBtn" aria-label="ページの一番上に戻る">TOP</a>
+
+<script>
+  (function(){
+    var btn = document.getElementById('topBtn');
+    function onScroll(){ btn.classList.toggle('show', window.scrollY > 400); }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+    btn.addEventListener('click', function(e){
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  })();
+</script>
+</body>
+</html>
